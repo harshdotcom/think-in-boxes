@@ -1,0 +1,1 @@
+{"b3467b1499f90fcc":{"stdout":"See [your order](https://dabba.example/orders/B7).\nDone! ok\n","stderr":"","id":"guardrails"},"d54eb7a1d5157a36":{"stdout":"find_order  yes\nsend_mail   yes\nread_mail   yes\nsend_mail   ask the user, and show the exact text\n","stderr":"","id":"guardrails"}}

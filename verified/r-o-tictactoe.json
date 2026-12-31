@@ -1,0 +1,1 @@
+{"030b17879000753c":{"stdout":"LineSums:  500 games agree, a winner at 2388 of the checks\nForgetful: game 0: they disagree\n","stderr":"","id":"o-tictactoe"},"03ab0b951f4ad789":{"stdout":"","stderr":"","id":"o-tictactoe"},"0e0685c410ba5ce3":{"stdout":"","stderr":"","id":"o-tictactoe"},"dde607dec4aa9e99":{"stdout":"before: None\nafter:  X\n","stderr":"","id":"o-tictactoe"}}

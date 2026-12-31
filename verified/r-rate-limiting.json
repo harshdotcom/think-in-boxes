@@ -1,0 +1,1 @@
+{"38a578835000e09a":{"stdout":"rush of 15: 10 pass\n5 s later, 8 more: 5 pass\nafter a long rest: 10 pass\n","stderr":"","id":"rate-limiting"},"f9cf550b00150e2f":{"stdout":"rush at the edge  sent 200\n  fixed window   200 passed\n  sliding window 100 passed\n2 a second        sent 240\n  fixed window   200 passed\n  sliding window 199 passed\n","stderr":"","id":"rate-limiting"}}

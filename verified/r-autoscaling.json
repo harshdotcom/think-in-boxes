@@ -1,0 +1,1 @@
+{"fae5adc45d6413f5":{"stdout":"new server after 1 min:  0.0% turned away, 17 servers\nnew server after 2 min:  1.4% turned away, 17 servers\nnew server after 3 min:  5.9% turned away, 17 servers\nnew server after 5 min: 14.9% turned away, 17 servers\n5 min, but called at 4:    0.0% turned away, 17 servers\n","stderr":"","id":"autoscaling"}}

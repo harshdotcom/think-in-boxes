@@ -1,0 +1,1 @@
+{"8bdb947bef0752de":{"stdout":"one by one: 51 questions to the database\ncollected:  2 questions, same answer: True\n","stderr":"","id":"rpc-graphql"},"fff447e935ab4513":{"stdout":"41 bytes of JSON: {\"id\": 71, \"dish\": \"thali\", \"total\": 150}\n12 bytes of protobuf: 08 47 12 05 74 68 61 6c 69 18 96 01\n","stderr":"","id":"rpc-graphql"}}

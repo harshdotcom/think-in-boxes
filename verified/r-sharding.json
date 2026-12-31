@@ -1,0 +1,1 @@
+{"ba0394c7236fe04c":{"stdout":"orders     1,000 a second,  1.5 TB after a year\npositions 20,000 a second,  1.7 TB in 30 days\n","stderr":"","id":"sharding"},"c08255659995131f":{"stdout":"cut by day:   [(1, 3600)]\ncut by hash:  [(0, 888), (1, 907), (2, 897), (3, 908)]\n","stderr":"","id":"sharding"}}

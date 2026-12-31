@@ -1,0 +1,24 @@
+/* the drawings follow the page: one colour, one meaning, in both looks */
+.dia,.scene{display:block;width:100%;height:auto;max-width:calc(var(--w)*1.12px);margin-inline:auto;overflow:visible}
+.dia text,.scene text{fill:var(--ink)}
+.sa{font-family:var(--sans);font-weight:500}.sa.b{font-weight:700}.mo{font-family:var(--mono);font-weight:450}.ha{font-family:Kalam,cursive;font-weight:400}.sa.i,.mo.i{font-style:italic}.u{text-decoration:underline}
+.halo{paint-order:stroke;stroke:var(--fig);stroke-width:5px;stroke-linejoin:round}
+.ln{stroke-linecap:round;stroke-linejoin:round}.nof,.f-none{fill:none}.s-none{stroke:none}.dash{stroke-dasharray:6 6}
+.s-ink{stroke:var(--ink)}.s-line{stroke:var(--soft)}.s-edge{stroke:var(--edge)}.s-grid{stroke:var(--line)}
+.f-ink{fill:var(--ink)}.f-line{fill:var(--soft)}.f-card{fill:var(--card)}.f-bg{fill:var(--fig)}.f-zone{fill:var(--zone)}
+.t-soft{fill:var(--soft)!important}.t-line{fill:var(--soft)!important}
+.s-n{stroke:var(--n)}.s-b{stroke:var(--b)}.s-g{stroke:var(--g)}.s-y{stroke:var(--y)}.s-o{stroke:var(--o)}.s-v{stroke:var(--v)}.s-m{stroke:var(--m)}.s-r{stroke:var(--r0)}.s-k{stroke:var(--ink)}
+.f-n{fill:var(--n)}.f-b{fill:var(--b)}.f-g{fill:var(--g)}.f-y{fill:var(--y)}.f-o{fill:var(--o)}.f-v{fill:var(--v)}.f-m{fill:var(--m)}.f-r{fill:var(--r0)}.f-k{fill:var(--ink)}
+.t-n{fill:var(--n)!important}.t-b{fill:var(--b)!important}.t-g{fill:var(--g)!important}.t-y{fill:var(--y)!important}.t-o{fill:var(--o)!important}.t-v{fill:var(--v)!important}.t-m{fill:var(--m)!important}.t-r{fill:var(--r0)!important}
+.f-nb{fill:color-mix(in srgb,var(--n) var(--mix),var(--fig))}.f-bb{fill:color-mix(in srgb,var(--b) var(--mix),var(--fig))}.f-gb{fill:color-mix(in srgb,var(--g) var(--mix),var(--fig))}.f-yb{fill:color-mix(in srgb,var(--y) var(--mix),var(--fig))}.f-ob{fill:color-mix(in srgb,var(--o) var(--mix),var(--fig))}.f-vb{fill:color-mix(in srgb,var(--v) var(--mix),var(--fig))}.f-mb{fill:color-mix(in srgb,var(--m) var(--mix),var(--fig))}.f-rb{fill:color-mix(in srgb,var(--r0) var(--mix),var(--fig))}.f-kb{fill:color-mix(in srgb,var(--ink) 14%,var(--fig))}
+.f-bz{fill:color-mix(in srgb,var(--b) 7%,var(--fig))}.f-gz{fill:color-mix(in srgb,var(--g) 7%,var(--fig))}.f-yz{fill:color-mix(in srgb,var(--y) 7%,var(--fig))}.f-oz{fill:color-mix(in srgb,var(--o) 7%,var(--fig))}.f-vz{fill:color-mix(in srgb,var(--v) 7%,var(--fig))}.f-rz{fill:color-mix(in srgb,var(--r0) 7%,var(--fig))}.f-mz{fill:color-mix(in srgb,var(--m) 7%,var(--fig))}.f-nz{fill:color-mix(in srgb,var(--n) 7%,var(--fig))}
+/* the cast has its own colours, the same by day and by night */
+.scene{--dark:#14203a;overflow:hidden;border-radius:var(--r1)}
+.ol{stroke:#0b1528;stroke-linejoin:round;stroke-linecap:round}.nol{stroke:none}[class*="q-"]{stroke-linejoin:round;stroke-linecap:round}
+.k-b{fill:#7db8ff}.k-g{fill:#7fdc9a}.k-y{fill:#ffc53d}.k-o{fill:#ff9d5c}.k-v{fill:#c3adff}.k-m{fill:#7be3d6}.k-r{fill:#ff6f61}
+.k-b2{fill:#4b8ad6}.k-g2{fill:#d5f5de}.k-y2{fill:#d99a10}.k-o2{fill:#ffc193}.k-v2{fill:#9a80e0}.k-m2{fill:#f7a8a0}.k-r2{fill:#d9483b}
+.k-paper{fill:#fff8e6}.k-white{fill:#fff}.k-dark{fill:#14203a}.k-steel{fill:#cdd8e2}.k-steel2{fill:#aebccb}.k-wood{fill:#b9794b}.k-hair{fill:#2b1d1c}.k-cloth{fill:#8494ad}.k-jean{fill:#4d6ea8}.k-skin1{fill:#c98f63}.k-skin2{fill:#a86f47}.k-skin3{fill:#8a5836}
+.k-card{fill:var(--card)}.k-wall{fill:var(--wall)}.k-lit{fill:#ffd772}.k-off{fill:var(--off)}.k-moon{fill:var(--moon)}.k-floor{fill:var(--floor)}.k-wallin{fill:var(--wallin)}.k-floorin{fill:var(--floorin)}.k-glow{fill:var(--glow)}.k-fog{fill:var(--fogc)}
+.q-b{stroke:#7db8ff}.q-g{stroke:#7fdc9a}.q-y{stroke:#ffc53d}.q-o{stroke:#ff9d5c}.q-v{stroke:#c3adff}.q-m{stroke:#7be3d6}.q-r{stroke:#ff6f61}.q-b2{stroke:#4b8ad6}.q-o2{stroke:#e07b38}.q-r2{stroke:#d9483b}.q-g2{stroke:#d5f5de}
+.q-dark{stroke:#14203a}.q-ink{stroke:var(--ink)}.q-soft{stroke:var(--soft)}.q-edge{stroke:var(--edge)}.q-steel{stroke:#aebccb}.q-white{stroke:#fff}.q-paper{stroke:#fff8e6}.q-faint{stroke:#c9bfa6}.q-wood{stroke:#b9794b}.q-hair{stroke:#2b1d1c}.q-cloth{stroke:#8494ad}.q-jean{stroke:#4d6ea8}.q-skin1{stroke:#c98f63}
+.scene .x-ink{fill:var(--ink)}.scene .x-soft{fill:var(--soft)}.scene .x-dark{fill:#14203a}.scene .x-r{fill:var(--r0)}.scene .x-g{fill:var(--g)}.scene .x-b{fill:var(--b)}.scene .x-y{fill:var(--y)}.scene .x-o{fill:var(--o)}.scene .x-v{fill:var(--v)}.scene .x-m{fill:var(--m)}

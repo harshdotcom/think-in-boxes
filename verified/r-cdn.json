@@ -1,0 +1,1 @@
+{"870aef8e5fc9ac26":{"stdout":"/videos/biryani.mp4?expires=1000&sig=768bf0938cf4172...\nin time:   True\ntoo late:  False\nother film: False\n","stderr":"","id":"cdn"},"931abdff5d061b95":{"stdout":"5 copies when the whole address is the key\n2 copies with a clean key\n   /photos/paneer.jpg?fmt=webp&w=400\n   /photos/paneer.jpg?fmt=webp&w=800\n","stderr":"","id":"cdn"}}

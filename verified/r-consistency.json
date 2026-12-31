@@ -1,0 +1,1 @@
+{"7aa0cfd542bf5576":{"stdout":"Asha: ['B7'] from leader\nRavi: [] from copy in Pune\nAsha: ['B7'] from copy in Pune\n","stderr":"","id":"consistency"},"b3a468e69df84e9e":{"stdout":"Meera reads 120 later      linearizable: False sequential: True\nMeera reads 140, then 120  linearizable: False sequential: False\n","stderr":"","id":"consistency"}}

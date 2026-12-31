@@ -1,0 +1,1 @@
+{"4ab4da96f79a0df2":{"stdout":"api.dabba.example  203.0.113.7  trips: 3\nwww.dabba.example  203.0.113.8  trips: 1\napi.dabba.example  203.0.113.7  trips: 0\nwww.dabba.example  203.0.113.8  trips: 0\n","stderr":"","id":"dns"}}

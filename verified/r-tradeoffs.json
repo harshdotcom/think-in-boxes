@@ -1,0 +1,1 @@
+{"5e1d5a97e13a800e":{"stdout":"{'fresh': 3, 'simple': 3, 'cheap': 1} {'ask again': 24, 'open line': 25} -> open line\n{'fresh': 3, 'simple': 4, 'cheap': 1} {'ask again': 29, 'open line': 27} -> ask again\n{'fresh': 4, 'simple': 3, 'cheap': 1} {'ask again': 26, 'open line': 30} -> open line\n","stderr":"","id":"tradeoffs"}}

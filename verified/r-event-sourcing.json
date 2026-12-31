@@ -1,0 +1,1 @@
+{"624844b66eac9392":{"stdout":"now:              Account(balance=40, sold=420)\nafter three days: Account(balance=120, sold=420)\n","stderr":"","id":"event-sourcing"},"6f4656bb1605a826":{"stdout":"","stderr":"","id":"event-sourcing"},"ac8e9916aae5ab43":{"stdout":"ERROR:  duplicate key value violates unique constraint \"events_pkey\"\n","stderr":"","id":"event-sourcing"}}

@@ -1,0 +1,1 @@
+{"04bbe49a7a7ec77a":{"stdout":"0 reserved   39,500 left\n1 reserved   20,000 left\n2 reserved      500 left\n3 wait    1,500 left\nwith a limit of 400 tokens for the answer, 12 calls fit at once\n","stderr":"","id":"llm-gateway"},"df1f7523e722c1f9":{"stdout":"$0.00385 instead of $0.01100: 65% less\n","stderr":"","id":"llm-gateway"}}

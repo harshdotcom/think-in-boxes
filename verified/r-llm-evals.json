@@ -1,0 +1,1 @@
+{"18849c310425b37d":{"stdout":"lazy     agrees 90%, finds 0 of 5 bad answers\ncareful  agrees 90%, finds 4 of 5 bad answers\n","stderr":"","id":"llm-evals"},"f0fab52160d0e8fa":{"stdout":"late            old True   new True\nlate, Diwali    old False  new True\nnot in rules    old True   new False\nother's order   old True   new True\n","stderr":"","id":"llm-evals"}}

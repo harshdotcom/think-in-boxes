@@ -1,0 +1,1 @@
+{"a62529baa74856cd":{"stdout":"  did reserve kitchen\n  did take ₹250\n  FAILED find rider\n  made up for it: refund ₹250\n  made up for it: tell kitchen to stop\ncancelled\n  did reserve kitchen\n  did take ₹250\n  did find rider\ndelivered\n","stderr":"","id":"sagas"}}

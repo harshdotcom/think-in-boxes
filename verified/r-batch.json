@@ -1,0 +1,1 @@
+{"08c9337d1a00024e":{"stdout":"","stderr":"","id":"batch"},"cabe5484c7e8fece":{"stdout":" job  | sum\n------+------\n bad  | 1460\n good |  730\n(2 rows)\n\n","stderr":"","id":"batch"},"cd72e45c73be1bb0":{"stdout":"kitchens for each reducer: [98, 102]\nlines read 90,000, lines sent 600\nnothing lost: True\n","stderr":"","id":"batch"}}

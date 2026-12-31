@@ -1,0 +1,1 @@
+{"aac61b464cb77512":{"stdout":"each with a memory of its own\n  server 1: ['thali']\n  server 2: ['lassi']\n  server 1: ['thali', 'gulab jamun']\none shelf for all\n  server 1: ['thali']\n  server 2: ['thali', 'lassi']\n  server 1: ['thali', 'lassi', 'gulab jamun']\n","stderr":"","id":"stateless"}}

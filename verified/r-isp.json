@@ -1,0 +1,1 @@
+{"0d9faf2d14a654dd":{"stdout":"Fetch B7\n","stderr":"","id":"isp"},"62e50603be5b4a56":{"stdout":"Fetch B7\n","stderr":"","id":"isp"},"8e9877b3352413bf":{"stdout":"","stderr":"TypeError: Can't instantiate abstract class SameFakeAsBefore without an implementation for abstract method 'close_month'\n","id":"isp"}}

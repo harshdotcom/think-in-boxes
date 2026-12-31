@@ -1,0 +1,1 @@
+{"8a86bc4ef38702b4":{"stdout":"same password, same mark? False\nright: True\nwrong: False\n","stderr":"","id":"auth"},"991417ce91b4f358":{"stdout":"Asha        yes\nGadbad      no\ncook of 7   yes\ncook of 8   no\na new role  no\n","stderr":"","id":"auth"}}

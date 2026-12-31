@@ -1,0 +1,1 @@
+{"41ac4d40d032c17f":{"stdout":"mumbai.order.paid      goes to Mumbai office, archive\npune.order.cancelled   goes to refund desk, archive\n","stderr":"","id":"fan-out"},"e7705b69afc8a02c":{"stdout":"always copy     139,275 steps a day\nalways gather    64,557\npair by pair     23,507\n","stderr":"","id":"fan-out"}}
